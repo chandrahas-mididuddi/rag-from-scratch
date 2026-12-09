@@ -1,0 +1,7 @@
+Summit Cycles sells three bikes. The Trailblazer 500 is a mountain bike
+and costs $1,899. The Commuter 300 is a city bike and costs $1,199.
+The Roadster 700 is a road bike and costs $2,499. All three bikes come
+in four sizes: small, medium, large, and extra large. Every bike is
+assembled by a mechanic before it ships, and the assembly is included
+in the price. Customers can test ride any bike at the Summit Cycles
+store in Boulder, Colorado.

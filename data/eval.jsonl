@@ -1,0 +1,8 @@
+{"question": "How much does the Trailblazer 500 cost?", "expected_terms": ["$1,899"]}
+{"question": "How much does the Commuter 300 cost?", "expected_terms": ["$1,199"]}
+{"question": "How long is the frame warranty?", "expected_terms": ["5-year", "5-year warranty"]}
+{"question": "How long is the e-bike battery covered for?", "expected_terms": ["2 years"]}
+{"question": "When is shipping free?", "expected_terms": ["$150"]}
+{"question": "How long do I have to return a bike?", "expected_terms": ["30 days"]}
+{"question": "How often should I clean the chain?", "expected_terms": ["200 miles"]}
+{"question": "What is the capital of France?", "expected_terms": [], "expect_abstain": true}
